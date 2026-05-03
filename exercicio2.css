@@ -1,0 +1,49 @@
+body {
+  background-color: #efefef;
+  font-family: "Roboto", sans-serif;
+  color: #333333;
+}
+.imagens{
+  width: 150px;
+  height: 150px;
+}
+table {
+  background-color: #fff;
+  border-collapse: collapse;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150x;
+}
+.icone{
+    width: 100px;
+    height: 100px;
+}
+.titulo{
+  font-size: 50px;
+  text-align: center;
+}
+.subtitulo{
+  font-size: 25px;
+  color: black;
+  font-style: italic;
+}
+.frase{
+  font-size: 25px;
+}
+.coisas td{
+  border: 2px solid #000000;
+  text-align: center;
+  width: 180px;  
+  height: 30px;
+  text-align: center;
+}
+.outrascoisas td{
+  border: 2px solid #000000;
+  text-align: center;
+  width: 180px;  
+  height:180px;
+  text-align: center;
+} 
