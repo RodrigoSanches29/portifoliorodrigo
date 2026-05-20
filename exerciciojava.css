@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap'); /*fonte do googlefonts*/
+*{
+    font-family: "tudo";
+    font-size: 65px;
+    color: #af81fa;
+}
+@font-face {
+    font-family: "tudo";
+    src: url("fonte/Minecraft.ttf");
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    background: radial-gradient(circle at center, rgb(0, 0, 0),  rgb(10, 1, 17));
+
+    font-weight: 400;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150x;
+    background-color: rgb(5, 5, 5);
+    border-bottom: 2px solid #a020f0;
+    box-shadow: 0 0 10px #a020f0;
+}
+main{
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.icone{
+    width: 100px;
+    height: 100px;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    background-color:  rgb(5, 5, 5);
+    border-radius: 6px;
+    border: solid 2px #a020f0;
+    box-shadow: 0px 3px 4px rgba(0, 0, 0, 0.25);
+    padding: 1rem;
+    gap: 0.4rem;
+}
+
+
+
+p{
+    margin: 0.3rem;
+    margin-left: 0;
+}
+
+.resultado{
+    margin: 1rem;
+    margin-left: 0
+}
+
+button{
+    width: 10rem;
+    margin: 0;
+    padding: 0.5rem;
+    background-color:  rgb(5, 5, 5);
+    border-radius: 6px;
+    border: solid 2px #a020f0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+input[type="text"],input[type="number"]{
+    width: 100%;
+    margin: 0.3rem;
+    padding: 0.5rem;
+    border-style: none;
+    border-radius: 1rem;
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);
+    outline: none;
+}
+
+
+.opcoes{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin: 1rem;
+}
+
+.opcoes label {
+    display: flex;
+    align-items: center; 
+    justify-content: flex-start;
+    cursor: pointer;
+    width: fit-content; 
+}
+
+input[type="checkbox"]{
+    accent-color: #f7df1e;
+    margin: 0;
+    margin-right: 0.8rem;
+    width: 1rem;      
+    height: 1rem;
+    flex-shrink: 0;   
+    cursor: pointer;
+}
+
+.farol{
+    height: 2rem;
+    width: 2rem;
+    background-color: rgb(67, 67, 67);
+    border-radius: 50%;
+    display: flex;
+    margin: 0.3rem;
+}
+
+.parte-vermelha{
+    display: flex;
+}
+
+.parte-amarela{
+    display: flex;
+}
+
+.parte-verde{
+    display: flex;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px 150x;
+    background-color: rgb(5,5,5);
+    box-shadow: 0 0 10px #a020f0;
+    color:  rgb(143, 6, 223);
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+@keyframes neon {
+    0%   { color: #001aff; text-shadow: 0 0 5px #0b23fd; }
+    25%  { color: #21c512; text-shadow: 0 0 10px #2add1a; }
+    50%  { color: #6200ff; text-shadow: 0 0 15px #690efc; }
+    75%  { color: #ff0000; text-shadow: 0 0 10px #f71616; }
+    100% { color: #00eeff; text-shadow: 0 0 5px #19f0ff; }
+}
+.footer:hover{
+    animation: neon 1.5s infinite;
+}

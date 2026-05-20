@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <link rel="shortcut icon" type="image/x-icon" href="source/javascript.png">
+    <link rel="stylesheet" href="exerciciojava.css">
+</head>
+
+<body>
+    <header>
+        <span> 
+            <a href="index.html" id="iconeLink"> 
+            <img src="imagens/icone.png" class="icone"></a>
+            </span>
+    </header>
+
+   
+    <main>
+
+       
+        <section>
+            <h2>1 - Mostrar e ocultar elemento</h2>
+            <p id="ocultar">Este é um parágrafo que será mostrado e ocultado.</p>
+            <button id="botaoOcultar" class="botao">Ocultar</button>
+            <button id="botaoMostrar" class="botao">Mostrar</button>
+        </section>
+
+      
+        <section>
+            <h2>2 - Limpando conteúdo</h2>
+            <input type="text" id="campoTexto" placeholder="Digite algo">
+            <button id="botaoTrocar" class="botao">Trocar</button>
+            <button id="botaoLimpar" class="botao">Limpar</button>
+            <div id="conteudo" class="resultado">
+                <p>Seu texto vem aqui</p>
+            </div>
+        </section>
+
+       
+        <section>
+            <h2>3 - Múltiplas opções</h2>
+            <form id="form">
+                <p>Quais dessas opções são linguagens de programação?</p>
+                
+                <div class="opcoes">
+                    <label for="opcao1"><input type="checkbox" id="opcao1" value="Java"> Java</label>
+                    <label for="opcao2"><input type="checkbox" id="opcao2" value="HTML"> HTML</label>
+                    <label for="opcao3"><input type="checkbox" id="opcao3" value="Python"> Python</label>
+                    <label for="opcao4"><input type="checkbox" id="opcao4" value="Photoshop"> Photoshop</label>
+                </div>
+
+                <button id="botaoVerificar" class="botao">Verificar</button>
+            </form>
+        </section>
+
+    
+        <section>
+            <h2>4 - Lista de tarefas</h2>
+            <input type="text" id="novaTarefa" placeholder="Digite uma nova tarefa">
+            <button id="botaoAdicionar" class="botao">Adicionar</button>
+            <ul id="listaTarefas"></ul>
+        </section>
+
+      
+        <section>
+            <h2>5 - Conversor de temperatura</h2>
+            <p>Digite a temperatura em Celsius:</p>
+            <input type="number" id="numeroCelsius">
+            <button id="botaoConverter" class="botao">Converter para Fahrenheit</button>
+            <div id="resultadoTemp" class="resultado">Resultado</div>
+        </section>
+
+      
+        <section>
+            <h2>6 - Simulador de semáforo</h2>
+            <div class="parte-vermelha">
+                <span class="farol" id="circuloVermelho"></span> 
+                <button class="botaoFarol" id="botaoVermelho">Acender</button>
+            </div>
+            <div class="parte-amarela">
+                <span class="farol" id="circuloAmarelo"></span>
+                <button class="botaoFarol" id="botaoAmarelo">Acender</button>
+            </div>
+            <div class="parte-verde">    
+                <span class="farol" id="circuloVerde"></span>
+                <button class="botaoFarol" id="botaoVerde">Acender</button>
+            </div>
+        </section>
+
+      
+        <section>
+            <h2>7 - Gerador de tabuada</h2>
+            <input type="number" id="numeroTabuada">
+            <button id="botaoTabuada" class="botao">tabuada do 1 ao 10</button>
+            <ol id="tabuada"></ol>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+    <noscript>Seu navegador não suporta JavaScript.</noscript>
+<footer class="footer">
+            <p class="somCopyright">Copyrigths Rodrigo Sanches da Silva  :D</p>
+        </footer>
+</body>
+
+</html>
